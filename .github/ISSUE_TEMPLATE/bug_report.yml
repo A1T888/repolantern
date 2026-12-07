@@ -1,0 +1,52 @@
+name: Bug report
+description: Report incorrect behaviour or an unexpected scan result
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: What happened?
+      description: Describe the expected and actual behaviour. Redact private paths and repository content.
+      placeholder: I ran a command and expected one result, but observed another.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest safe reproduction, including the command and relevant file layout.
+      placeholder: |
+        1. Create or clone a repository with ...
+        2. Run `repolantern ...`
+        3. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RepoLantern version
+      description: Run `repolantern --version`.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python and operating system
+      placeholder: Python 3.12.12, Ubuntu 24.04
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Relevant output
+      description: Paste redacted terminal output or a minimal report excerpt. Never include credentials.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety check
+      options:
+        - label: This report contains no real credentials or private repository data.
+          required: true

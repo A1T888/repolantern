@@ -1,0 +1,37 @@
+name: Feature request
+description: Propose an improvement with clear use cases and trade-offs
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and use case
+      description: What are you trying to achieve, and why is current behaviour insufficient?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe the smallest useful change, including output or configuration examples where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Alternatives and trade-offs
+      description: Consider false positives, compatibility, performance, and whether existing tools solve this better.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary area
+      options:
+        - Check or scoring model
+        - CLI or configuration
+        - Report renderer
+        - Documentation
+        - Tests or automation
+        - Other
+    validations:
+      required: true

@@ -1,0 +1,3 @@
+# Keep the project's own published self-assessment near perfect.
+fail_under = 95
+exclude = []

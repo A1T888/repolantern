@@ -1,0 +1,6 @@
+include CHANGELOG.md CODE_OF_CONDUCT.md CONTRIBUTING.md ROADMAP.md SECURITY.md SUPPORT.md
+include Makefile .editorconfig .gitattributes .gitignore .repolantern.toml
+recursive-include .github *.md *.yml
+recursive-include docs *.md
+recursive-include examples *.html *.json
+recursive-include tests *.py

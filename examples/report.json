@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "RepoLantern",
+    "version": "0.1.0"
+  },
+  "target": "repolantern",
+  "score": 100.0,
+  "grade": "A",
+  "earned_weight": 100,
+  "possible_weight": 100,
+  "summary": {
+    "passed": 20,
+    "failed": 0,
+    "total": 20,
+    "excluded": []
+  },
+  "checks": [
+    {
+      "id": "readme",
+      "title": "Substantive README",
+      "category": "Documentation",
+      "weight": 10,
+      "earned_weight": 10,
+      "status": "pass",
+      "detail": "README.md provides a substantive project overview (5379 characters).",
+      "recommendation": "Add a clear problem statement, project overview, and next steps."
+    },
+    {
+      "id": "readme-onboarding",
+      "title": "Installation and usage",
+      "category": "Documentation",
+      "weight": 6,
+      "earned_weight": 6,
+      "status": "pass",
+      "detail": "README contains both installation and usage guidance.",
+      "recommendation": "Add Installation and Usage sections with copyable examples."
+    },
+    {
+      "id": "license",
+      "title": "Open-source license",
+      "category": "Documentation",
+      "weight": 10,
+      "earned_weight": 10,
+      "status": "pass",
+      "detail": "License terms are declared in LICENSE.",
+      "recommendation": "Choose an OSI-approved license and add its full text to LICENSE."
+    },
+    {
+      "id": "contributing",
+      "title": "Contribution guide",
+      "category": "Community",
+      "weight": 6,
+      "earned_weight": 6,
+      "status": "pass",
+      "detail": "Contribution guidance is available in CONTRIBUTING.md.",
+      "recommendation": "Add CONTRIBUTING.md with setup, test, and review instructions."
+    },
+    {
+      "id": "code-of-conduct",
+      "title": "Code of conduct",
+      "category": "Community",
+      "weight": 4,
+      "earned_weight": 4,
+      "status": "pass",
+      "detail": "Community expectations are documented in CODE_OF_CONDUCT.md.",
+      "recommendation": "Adopt a code of conduct and maintain a private reporting route."
+    },
+    {
+      "id": "issue-templates",
+      "title": "Issue templates",
+      "category": "Community",
+      "weight": 4,
+      "earned_weight": 4,
+      "status": "pass",
+      "detail": "Found 2 issue template(s) in .github/ISSUE_TEMPLATE.",
+      "recommendation": "Add bug and feature templates under .github/ISSUE_TEMPLATE."
+    },
+    {
+      "id": "pull-request-template",
+      "title": "Pull request template",
+      "category": "Community",
+      "weight": 3,
+      "earned_weight": 3,
+      "status": "pass",
+      "detail": "Pull request guidance is provided by .github/PULL_REQUEST_TEMPLATE.md.",
+      "recommendation": "Add .github/PULL_REQUEST_TEMPLATE.md with concise review prompts."
+    },
+    {
+      "id": "security-policy",
+      "title": "Security policy",
+      "category": "Security",
+      "weight": 8,
+      "earned_weight": 8,
+      "status": "pass",
+      "detail": "Vulnerability reporting guidance is available in SECURITY.md.",
+      "recommendation": "Add SECURITY.md with supported versions and a private reporting route."
+    },
+    {
+      "id": "tests",
+      "title": "Test suite",
+      "category": "Engineering",
+      "weight": 8,
+      "earned_weight": 8,
+      "status": "pass",
+      "detail": "Found 5 file(s) following common test naming conventions.",
+      "recommendation": "Add automated tests for core behaviour and edge cases."
+    },
+    {
+      "id": "continuous-integration",
+      "title": "Continuous integration",
+      "category": "Engineering",
+      "weight": 8,
+      "earned_weight": 8,
+      "status": "pass",
+      "detail": "Found 2 GitHub Actions workflow(s) with triggers and jobs.",
+      "recommendation": "Add CI that installs the project and runs its tests on proposed changes."
+    },
+    {
+      "id": "dependency-manifest",
+      "title": "Dependency manifest",
+      "category": "Engineering",
+      "weight": 4,
+      "earned_weight": 4,
+      "status": "pass",
+      "detail": "Dependency or build metadata found: pyproject.toml.",
+      "recommendation": "Declare the project's build system and dependencies in its standard manifest."
+    },
+    {
+      "id": "dependency-updates",
+      "title": "Dependency update automation",
+      "category": "Security",
+      "weight": 4,
+      "earned_weight": 4,
+      "status": "pass",
+      "detail": "Automated dependency updates are configured in .github/dependabot.yml.",
+      "recommendation": "Configure automated updates for packages and GitHub Actions."
+    },
+    {
+      "id": "gitignore",
+      "title": "Ignore rules",
+      "category": "Engineering",
+      "weight": 3,
+      "earned_weight": 3,
+      "status": "pass",
+      "detail": ".gitignore is present at the repository root.",
+      "recommendation": "Add language-appropriate ignore rules for secrets, caches, and build output."
+    },
+    {
+      "id": "secret-scan",
+      "title": "No obvious committed secrets",
+      "category": "Security",
+      "weight": 8,
+      "earned_weight": 8,
+      "status": "pass",
+      "detail": "No high-confidence private key or common token patterns detected in scanned text files.",
+      "recommendation": "Remove exposed credentials, rotate them, and use a secret manager; history may also need cleaning."
+    },
+    {
+      "id": "changelog",
+      "title": "Changelog",
+      "category": "Releases",
+      "weight": 3,
+      "earned_weight": 3,
+      "status": "pass",
+      "detail": "Change history is recorded in CHANGELOG.md.",
+      "recommendation": "Add CHANGELOG.md and keep releases organised by version."
+    },
+    {
+      "id": "release-automation",
+      "title": "Release automation",
+      "category": "Releases",
+      "weight": 3,
+      "earned_weight": 3,
+      "status": "pass",
+      "detail": "Release or publishing automation detected in .github/workflows/release.yml.",
+      "recommendation": "Add a least-privilege release workflow triggered by a reviewed release event."
+    },
+    {
+      "id": "editorconfig",
+      "title": "Editor configuration",
+      "category": "Engineering",
+      "weight": 2,
+      "earned_weight": 2,
+      "status": "pass",
+      "detail": "Editor formatting defaults are declared in .editorconfig.",
+      "recommendation": "Add .editorconfig with charset, indentation, and final-newline settings."
+    },
+    {
+      "id": "documentation",
+      "title": "Supplementary documentation",
+      "category": "Documentation",
+      "weight": 2,
+      "earned_weight": 2,
+      "status": "pass",
+      "detail": "Found 6 supplementary Markdown document(s) in docs/.",
+      "recommendation": "Move detailed architecture, configuration, and operating guidance into docs/."
+    },
+    {
+      "id": "development-setup",
+      "title": "Repeatable development setup",
+      "category": "Engineering",
+      "weight": 2,
+      "earned_weight": 2,
+      "status": "pass",
+      "detail": "Repeatable development tasks are defined in Makefile.",
+      "recommendation": "Add a Makefile, justfile, Taskfile, or devcontainer for setup and verification."
+    },
+    {
+      "id": "roadmap",
+      "title": "Project roadmap",
+      "category": "Community",
+      "weight": 2,
+      "earned_weight": 2,
+      "status": "pass",
+      "detail": "Project direction is documented in ROADMAP.md.",
+      "recommendation": "Add a concise ROADMAP.md without promising dates you cannot control."
+    }
+  ]
+}
