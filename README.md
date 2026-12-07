@@ -4,8 +4,6 @@
 
 RepoLantern is a local-first repository readiness auditor. It runs 20 deterministic checks across documentation, community health, engineering, security, and release hygiene, then explains exactly where points were earned or lost.
 
-**Reviewing this project? Start with the [five-minute reviewer guide](docs/reviewer-guide.md).**
-
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Runtime dependencies: none](https://img.shields.io/badge/runtime%20dependencies-none-success)](pyproject.toml)
